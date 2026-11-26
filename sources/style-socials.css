@@ -82,6 +82,11 @@
     --social-glow: rgba(204, 255, 0, 0.07);
 }
 
+.Social_Card--youtube {
+    --social-accent: #FF0000;
+    --social-glow: rgba(255, 0, 0, 0.07);
+}
+
 
 /* ========================================
    HOVER & INTERACTION
