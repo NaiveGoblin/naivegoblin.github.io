@@ -1571,3 +1571,21 @@ a {
         padding: 16px;
     }
 }
+
+
+/* YouTube Video Embed */
+
+.Article_Featured_Image iframe {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+}
